@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Jaya Chandra</h1>
+<h1 align="center">Hi 👋, I'm Jayachandra</h1>
 
 <h3 align="center">
 Java Full Stack Developer | B.Tech Graduate
@@ -13,7 +13,7 @@ Building scalable, secure and user-friendly web applications.
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech graduate in Artificial Intelligence and Data Science.
-- 🚀 Experienced in developing RESTful APIs and full-stack applications.
+- 🚀 Experienced in developing RESTful APIs.
 - 🔐 Hands-on experience with Spring Security and role-based authentication.
 - ☁️ Experience in deploying applications on cloud platforms.
 - 🧠 Practising Data Structures and Algorithms.
@@ -108,7 +108,6 @@ MySQL, REST APIs, Postman
 - Spring Boot and Spring Security
 - React.js
 - Data Structures and Algorithms
-- System Design
 - Backend Development Best Practices
 
 ---
