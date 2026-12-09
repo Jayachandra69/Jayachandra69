@@ -44,7 +44,6 @@ Building scalable, secure and user-friendly web applications.
 ### Database
 
 ![MySQL](https://skillicons.dev/icons?i=mysql)
-![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Tools and Technologies
 
